@@ -8047,7 +8047,7 @@ function adminSettings() {
     const intervalMs = (Number(cfg.backupIntervalHours) || 6) * 3600 * 1000;
     const nextInMs = lastAutoBackupTs ? Math.max(0, (lastAutoBackupTs + intervalMs) - Date.now()) : intervalMs;
     const lastSnap = idbSnapshots[0] || null;
-    const secretSet = !!getCloudSecret();
+    const secretSet  = !!getCloudSecret();
 
     return pills + `
       <div class="banner banner-info" style="align-items:flex-start;">
